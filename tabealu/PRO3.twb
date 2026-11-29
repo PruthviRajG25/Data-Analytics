@@ -1,0 +1,577 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='561e5376f2b392366e8c339f7e5fbdd3e46ebe3a07bb939dd31b9fd8cfb8c28a' _.fcp.WorkbookFingerprinting.true...creator-author-id='561e5376f2b392366e8c339f7e5fbdd3e46ebe3a07bb939dd31b9fd8cfb8c28a' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='a26469319cf47a8caa90519ee3947c0b2cfa2cae0616cd724d818791a927cf3c' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='a26469319cf47a8caa90519ee3947c0b2cfa2cae0616cd724d818791a927cf3c' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Select Genre' datatype='string' name='[Parameter 0528043421007874]' param-domain-type='list' role='measure' type='nominal' value='&quot;Action&quot;'>
+        <calculation class='tableau' formula='&quot;Action&quot;' />
+        <members>
+          <member value='&quot;Action&quot;' />
+          <member value='&quot;Adventure&quot;' />
+          <member value='&quot;Fighting&quot;' />
+          <member value='&quot;Misc&quot;' />
+          <member value='&quot;Platform&quot;' />
+          <member value='&quot;Puzzle&quot;' />
+          <member value='&quot;Racing&quot;' />
+          <member value='&quot;Role-Playing&quot;' />
+          <member value='&quot;Shooter&quot;' />
+          <member value='&quot;Simulation&quot;' />
+          <member value='&quot;Sports&quot;' />
+          <member value='&quot;Strategy&quot;' />
+        </members>
+      </column>
+    </datasource>
+    <datasource caption='vgsales' inline='true' name='federated.1h46ibe1cbkkgj1h08i0y1qtg0od' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='vgsales' name='textscan.1uzfy1j0o22c5i1ee3fw2196hiu6'>
+            <connection class='textscan' directory='C:/Users/ADMIN/Downloads' filename='vgsales.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1uzfy1j0o22c5i1ee3fw2196hiu6' name='vgsales.csv' table='[vgsales#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='Rank' ordinal='0' />
+            <column datatype='string' name='Name' ordinal='1' />
+            <column datatype='string' name='Platform' ordinal='2' />
+            <column datatype='integer' name='Year' ordinal='3' />
+            <column datatype='string' name='Genre' ordinal='4' />
+            <column datatype='string' name='Publisher' ordinal='5' />
+            <column datatype='real' name='NA_Sales' ordinal='6' />
+            <column datatype='real' name='EU_Sales' ordinal='7' />
+            <column datatype='real' name='JP_Sales' ordinal='8' />
+            <column datatype='real' name='Other_Sales' ordinal='9' />
+            <column datatype='real' name='Global_Sales' ordinal='10' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rank</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rank]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Rank</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Platform</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Platform]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Platform</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Genre</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Genre]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Genre</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Publisher</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Publisher]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Publisher</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NA_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[NA_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>NA_Sales</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EU_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[EU_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>EU_Sales</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>JP_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[JP_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>JP_Sales</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Other_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Other_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Other_Sales</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Global_Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Global_Sales]</local-name>
+            <parent-name>[vgsales.csv]</parent-name>
+            <remote-alias>Global_Sales</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Global Sales - EU Sales ' datatype='real' name='[Calculation_0528043419754496]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Global_Sales] - [EU_Sales]' />
+      </column>
+      <column caption='Sales by Genre' datatype='real' name='[Calculation_0528043421552644]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Genre] = [Parameters].[Parameter 0528043421007874] THEN [Global_Sales] ELSE 0 END' />
+      </column>
+      <column caption='Sales by Genre1' datatype='real' name='[Calculation_0528043422625800]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [Genre] = [Parameters].[Parameter 0528043421007874] THEN [Global_Sales] ELSE 0 END' />
+      </column>
+      <column caption='EU Sales' datatype='real' name='[EU_Sales]' role='measure' type='quantitative' />
+      <column caption='Global Sales' datatype='real' name='[Global_Sales]' role='measure' type='quantitative' />
+      <column caption='JP Sales' datatype='real' name='[JP_Sales]' role='measure' type='quantitative' />
+      <column caption='NA Sales' datatype='real' name='[NA_Sales]' role='measure' type='quantitative' />
+      <column caption='Other Sales' datatype='real' name='[Other_Sales]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='vgsales.csv' datatype='table' name='[__tableau_internal_object_id__].[vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_0528043419754496]' derivation='Sum' name='[sum:Calculation_0528043419754496:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[EU_Sales]' derivation='Sum' name='[sum:EU_Sales:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Global_Sales]' derivation='Sum' name='[sum:Global_Sales:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[sum:EU_Sales:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[sum:Calculation_0528043419754496:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[sum:Global_Sales:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='Rank' />
+        <field-sort-custom-order field='Name' />
+        <field-sort-custom-order field='Platform' />
+        <field-sort-custom-order field='Year' />
+        <field-sort-custom-order field='Genre' />
+        <field-sort-custom-order field='Calculation_0528043422625800' />
+        <field-sort-custom-order field='Publisher' />
+        <field-sort-custom-order field='NA_Sales' />
+        <field-sort-custom-order field='EU_Sales' />
+        <field-sort-custom-order field='JP_Sales' />
+        <field-sort-custom-order field='Other_Sales' />
+        <field-sort-custom-order field='Global_Sales' />
+        <field-sort-custom-order field='Calculation_0528043419754496' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Select Genre' datatype='string' name='[Parameter 0528043421007874]' param-domain-type='list' role='measure' type='nominal' value='&quot;Action&quot;'>
+          <calculation class='tableau' formula='&quot;Action&quot;' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='vgsales.csv' id='vgsales.csv_377BDBE2A8A8415AB67D0B3DACDA6980'>
+            <properties context=''>
+              <relation connection='textscan.1uzfy1j0o22c5i1ee3fw2196hiu6' name='vgsales.csv' table='[vgsales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Rank' ordinal='0' />
+                  <column datatype='string' name='Name' ordinal='1' />
+                  <column datatype='string' name='Platform' ordinal='2' />
+                  <column datatype='integer' name='Year' ordinal='3' />
+                  <column datatype='string' name='Genre' ordinal='4' />
+                  <column datatype='string' name='Publisher' ordinal='5' />
+                  <column datatype='real' name='NA_Sales' ordinal='6' />
+                  <column datatype='real' name='EU_Sales' ordinal='7' />
+                  <column datatype='real' name='JP_Sales' ordinal='8' />
+                  <column datatype='real' name='Other_Sales' ordinal='9' />
+                  <column datatype='real' name='Global_Sales' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Global Sales per Year</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='vgsales' name='federated.1h46ibe1cbkkgj1h08i0y1qtg0od' />
+            <datasource name='Parameters' />
+          </datasources>
+          <datasource-dependencies datasource='Parameters'>
+            <column caption='Select Genre' datatype='string' name='[Parameter 0528043421007874]' param-domain-type='list' role='measure' type='nominal' value='&quot;Action&quot;'>
+              <calculation class='tableau' formula='&quot;Action&quot;' />
+            </column>
+          </datasource-dependencies>
+          <datasource-dependencies datasource='federated.1h46ibe1cbkkgj1h08i0y1qtg0od'>
+            <column caption='Sales by Genre' datatype='real' name='[Calculation_0528043421552644]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [Genre] = [Parameters].[Parameter 0528043421007874] THEN [Global_Sales] ELSE 0 END' />
+            </column>
+            <column datatype='string' name='[Genre]' role='dimension' type='nominal' />
+            <column caption='Global Sales' datatype='real' name='[Global_Sales]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0528043421552644]' derivation='Sum' name='[sum:Calculation_0528043421552644:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[none:Year:qk]' included-values='in-range'>
+            <min>2000</min>
+            <max>2016</max>
+          </filter>
+          <slices>
+            <column>[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[none:Year:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([Parameters].[Parameter 0528043421007874] * [federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[sum:Calculation_0528043421552644:qk])</rows>
+        <cols>[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[none:Year:qk]</cols>
+      </table>
+      <simple-id uuid='{43CF4295-7BAD-41A0-A65A-41587445FD59}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='compact' param='[Parameters].[Parameter 0528043421007874]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[Parameters].[Parameter 0528043421007874]</field>
+            <field>[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[:Measure Names]</field>
+            <field>[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[none:Genre:nk]</field>
+            <field>[federated.1h46ibe1cbkkgj1h08i0y1qtg0od].[none:Year:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{6AE03184-4FE7-4E4C-8127-2615E555EA0F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
