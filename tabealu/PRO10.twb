@@ -1,0 +1,2763 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='561e5376f2b392366e8c339f7e5fbdd3e46ebe3a07bb939dd31b9fd8cfb8c28a' _.fcp.WorkbookFingerprinting.true...creator-author-id='561e5376f2b392366e8c339f7e5fbdd3e46ebe3a07bb939dd31b9fd8cfb8c28a' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='a26469319cf47a8caa90519ee3947c0b2cfa2cae0616cd724d818791a927cf3c' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='a26469319cf47a8caa90519ee3947c0b2cfa2cae0616cd724d818791a927cf3c' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Exp-10_world_gdp_data' inline='true' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Exp-10_world_gdp_data' name='textscan.0p1aoc71e952au183b2j40ldra0y'>
+            <connection class='textclean' cleaning='yes' compat='no' csvFile='C:/Users/ADMIN/OneDrive/Desktop/DV/DATASETS/Data Visualization Lab DataSet/Exp-10_world_gdp_data.csv' dataRefreshTime='' directory='C:/Users/ADMIN/OneDrive/Desktop/DV/DATASETS/Data Visualization Lab DataSet' filename='C:/Users/ADMIN/AppData/Local/Temp/TableauTemp/0792j0i0wabvyh10myqcy1cjyybc/Exp-10_world_gdp_data.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0p1aoc71e952au183b2j40ldra0y' name='Exp-10_world_gdp_data.csv' table='[Exp-10_world_gdp_data#csv$]' type='table'>
+          <columns character-set='windows-1252' gridOrigin='A1:AU197:no:A1:AU197:1' header='no' locale='en_IN' separator=','>
+            <column datatype='string' name='country_name' ordinal='0' />
+            <column datatype='string' name='indicator_name' ordinal='1' />
+            <column datatype='real' name='1980' ordinal='2' />
+            <column datatype='real' name='1981' ordinal='3' />
+            <column datatype='real' name='1982' ordinal='4' />
+            <column datatype='real' name='1983' ordinal='5' />
+            <column datatype='real' name='1984' ordinal='6' />
+            <column datatype='real' name='1985' ordinal='7' />
+            <column datatype='real' name='1986' ordinal='8' />
+            <column datatype='real' name='1987' ordinal='9' />
+            <column datatype='real' name='1988' ordinal='10' />
+            <column datatype='real' name='1989' ordinal='11' />
+            <column datatype='real' name='1990' ordinal='12' />
+            <column datatype='real' name='1991' ordinal='13' />
+            <column datatype='real' name='1992' ordinal='14' />
+            <column datatype='real' name='1993' ordinal='15' />
+            <column datatype='real' name='1994' ordinal='16' />
+            <column datatype='real' name='1995' ordinal='17' />
+            <column datatype='real' name='1996' ordinal='18' />
+            <column datatype='real' name='1997' ordinal='19' />
+            <column datatype='real' name='1998' ordinal='20' />
+            <column datatype='real' name='1999' ordinal='21' />
+            <column datatype='real' name='2000' ordinal='22' />
+            <column datatype='real' name='2001' ordinal='23' />
+            <column datatype='real' name='2002' ordinal='24' />
+            <column datatype='real' name='2003' ordinal='25' />
+            <column datatype='real' name='2004' ordinal='26' />
+            <column datatype='real' name='2005' ordinal='27' />
+            <column datatype='real' name='2006' ordinal='28' />
+            <column datatype='real' name='2007' ordinal='29' />
+            <column datatype='real' name='2008' ordinal='30' />
+            <column datatype='real' name='2009' ordinal='31' />
+            <column datatype='real' name='2010' ordinal='32' />
+            <column datatype='real' name='2011' ordinal='33' />
+            <column datatype='real' name='2012' ordinal='34' />
+            <column datatype='real' name='2013' ordinal='35' />
+            <column datatype='real' name='2014' ordinal='36' />
+            <column datatype='real' name='2015' ordinal='37' />
+            <column datatype='real' name='2016' ordinal='38' />
+            <column datatype='real' name='2017' ordinal='39' />
+            <column datatype='real' name='2018' ordinal='40' />
+            <column datatype='real' name='2019' ordinal='41' />
+            <column datatype='real' name='2020' ordinal='42' />
+            <column datatype='real' name='2021' ordinal='43' />
+            <column datatype='real' name='2022' ordinal='44' />
+            <column datatype='real' name='2023' ordinal='45' />
+            <column datatype='real' name='2024' ordinal='46' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>1</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:AU197:no:A1:AU197:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>8012</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[country_name]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>country_name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>indicator_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[indicator_name]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>indicator_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1980</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1980]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1980</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1981</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1981]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1981</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1982</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1982]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1982</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1983</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1983]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1983</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1984</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1984]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1984</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1985</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1985]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1985</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1986</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1986]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1986</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1987</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1987]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1987</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1988</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1988]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1988</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1989</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1989]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1989</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1990</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1990]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1990</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1991</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1991]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1991</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1992</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1992]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1992</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1993</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1993]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1993</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1994</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1994]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1994</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1995</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1995]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1995</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1996</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1996]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1996</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1997</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1997]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1997</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1998</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1998]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1998</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>1999</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[1999]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>1999</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2000</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2000]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2000</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2001</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2001]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2001</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2002</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2002]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2002</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2003</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2003]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2003</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2004</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2004]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2004</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2005</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2005]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2005</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2006</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2006]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2006</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2007</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2007]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2007</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2008</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2008]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2008</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2009</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2009]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2009</remote-alias>
+            <ordinal>31</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2010</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2010]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2010</remote-alias>
+            <ordinal>32</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2011</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2011]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2011</remote-alias>
+            <ordinal>33</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2012</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2012]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2012</remote-alias>
+            <ordinal>34</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2013</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2013]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2013</remote-alias>
+            <ordinal>35</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2014</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2014]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2014</remote-alias>
+            <ordinal>36</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2015</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2015]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2015</remote-alias>
+            <ordinal>37</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2016</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2016]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2016</remote-alias>
+            <ordinal>38</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2017</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2017]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2017</remote-alias>
+            <ordinal>39</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2018</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2018]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2018</remote-alias>
+            <ordinal>40</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2019</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2019]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2019</remote-alias>
+            <ordinal>41</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2020</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2020]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2020</remote-alias>
+            <ordinal>42</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2021</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2021]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2021</remote-alias>
+            <ordinal>43</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2022</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2022]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2022</remote-alias>
+            <ordinal>44</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2023</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2023]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2023</remote-alias>
+            <ordinal>45</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>2024</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[2024]</local-name>
+            <parent-name>[Exp-10_world_gdp_data.csv]</parent-name>
+            <remote-alias>2024</remote-alias>
+            <ordinal>46</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='real' name='[2004]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2005]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2006]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2007]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2008]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2009]' role='measure' type='quantitative' />
+      <column datatype='real' name='[2010]' role='measure' type='quantitative' />
+      <column caption='Exp-10_world_gdp_data.csv' datatype='table' name='[__tableau_internal_object_id__].[Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B]' role='measure' type='quantitative' />
+      <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column-instance column='[2010]' derivation='Avg' name='[avg:2010:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+      <column-instance column='[2004]' derivation='Sum' name='[sum:2004:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2005]' derivation='Sum' name='[sum:2005:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2006]' derivation='Sum' name='[sum:2006:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2007]' derivation='Sum' name='[sum:2007:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2008]' derivation='Sum' name='[sum:2008:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2009]' derivation='Sum' name='[sum:2009:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[2010]' derivation='Sum' name='[sum:2010:qk]' pivot='key' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:country_name:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Aruba&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Burundi&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Dominica&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Guatemala&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Kenya&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Malta&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;North Macedonia&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Samoa&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Switzerland&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Uzbekistan&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Afghanistan&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Bhutan&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Congo, Republic of&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;France&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Iraq&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Lithuania&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Namibia&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Puerto Rico&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Somalia&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Turkmenistan&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Angola&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Brazil&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Cyprus&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Germany&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Jamaica&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Malawi&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;New Zealand&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Rwanda&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Sri Lanka&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;United Arab Emirates&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Bahamas, The&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Canada&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;El Salvador&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Haiti&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Kuwait&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Mexico&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Palau&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Senegal&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Tanzania&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;West Bank and Gaza&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Australia&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Cabo Verde&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Dominican Republic&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Guinea&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Kiribati&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Marshall Islands&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Norway&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;San Marino&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Syria&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Vanuatu&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Antigua and Barbuda&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Brunei Darussalam&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Czech Republic&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Ghana&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Japan&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Malaysia&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Nicaragua&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Saint Kitts and Nevis&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Sudan&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;United Kingdom&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Belize&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Comoros&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Fiji&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Indonesia&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Liberia&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Mozambique&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Poland&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Slovenia&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Tunisia&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Albania&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Bolivia&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Costa Rica&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Gabon&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Ireland&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Luxembourg&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Nauru&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Qatar&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;South Africa&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Tuvalu&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Belarus&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;China, People&apos;s Republic of&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Eswatini&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Iceland&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Lebanon&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Montenegro&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Peru&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Singapore&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Tonga&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Argentina&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Bulgaria&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Denmark&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Greece&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Jordan&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Maldives&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Niger&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Saint Lucia&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Suriname&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;United States&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Bahrain&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Central African Republic&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Equatorial Guinea&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Honduras&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Kyrgyz Republic&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Micronesia, Fed. States of&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Panama&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Romania&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Serbia&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Thailand&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Yemen&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Bangladesh&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Chad&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Eritrea&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Hong Kong SAR&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Lao P.D.R.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Moldova&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Papua New Guinea&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Seychelles&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Timor-Leste&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Zambia&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Belgium&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Colombia&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Ethiopia&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;India&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Lesotho&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Morocco&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Philippines&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Slovak Republic&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Trinidad and Tobago&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Benin&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Congo, Dem. Rep. of the&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Finland&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Iran&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Libya&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Myanmar&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Portugal&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Solomon Islands&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Türkiye, Republic of&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Austria&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Cambodia&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Ecuador&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Guinea-Bissau&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Korea, Republic of&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Mauritania&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Oman&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;São Tomé and Príncipe&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Taiwan Province of China&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Venezuela&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Armenia&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Burkina Faso&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Djibouti&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Grenada&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Kazakhstan&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Mali&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Nigeria&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Saint Vincent and the Grenadines&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Sweden&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Uruguay&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Algeria&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Bosnia and Herzegovina&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Côte d&apos;Ivoire&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Gambia, The&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Israel&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Macao SAR&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Nepal&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;South Sudan, Republic of&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Uganda&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Barbados&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Chile&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Estonia&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Hungary&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Latvia&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Mongolia&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Paraguay&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Sierra Leone&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Togo&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Zimbabwe&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Azerbaijan&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Cameroon&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Egypt&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Guyana&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Kosovo&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Mauritius&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Pakistan&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Saudi Arabia&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Tajikistan&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Vietnam&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Andorra&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Botswana&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Croatia&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Georgia&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Italy&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Madagascar&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Netherlands&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Russian Federation&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Spain&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Ukraine&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2004:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2008:qk]&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2007:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[avg:2010:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2010:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2006:qk]&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2009:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2005:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Exp-10_world_gdp_data.csv' id='Exp-10_world_gdp_data.csv_87EBFEB1705842199EBFDA3948A7DE5B'>
+            <properties context=''>
+              <relation connection='textscan.0p1aoc71e952au183b2j40ldra0y' name='Exp-10_world_gdp_data.csv' table='[Exp-10_world_gdp_data#csv$]' type='table'>
+                <columns character-set='windows-1252' gridOrigin='A1:AU197:no:A1:AU197:1' header='no' locale='en_IN' separator=','>
+                  <column datatype='string' name='country_name' ordinal='0' />
+                  <column datatype='string' name='indicator_name' ordinal='1' />
+                  <column datatype='real' name='1980' ordinal='2' />
+                  <column datatype='real' name='1981' ordinal='3' />
+                  <column datatype='real' name='1982' ordinal='4' />
+                  <column datatype='real' name='1983' ordinal='5' />
+                  <column datatype='real' name='1984' ordinal='6' />
+                  <column datatype='real' name='1985' ordinal='7' />
+                  <column datatype='real' name='1986' ordinal='8' />
+                  <column datatype='real' name='1987' ordinal='9' />
+                  <column datatype='real' name='1988' ordinal='10' />
+                  <column datatype='real' name='1989' ordinal='11' />
+                  <column datatype='real' name='1990' ordinal='12' />
+                  <column datatype='real' name='1991' ordinal='13' />
+                  <column datatype='real' name='1992' ordinal='14' />
+                  <column datatype='real' name='1993' ordinal='15' />
+                  <column datatype='real' name='1994' ordinal='16' />
+                  <column datatype='real' name='1995' ordinal='17' />
+                  <column datatype='real' name='1996' ordinal='18' />
+                  <column datatype='real' name='1997' ordinal='19' />
+                  <column datatype='real' name='1998' ordinal='20' />
+                  <column datatype='real' name='1999' ordinal='21' />
+                  <column datatype='real' name='2000' ordinal='22' />
+                  <column datatype='real' name='2001' ordinal='23' />
+                  <column datatype='real' name='2002' ordinal='24' />
+                  <column datatype='real' name='2003' ordinal='25' />
+                  <column datatype='real' name='2004' ordinal='26' />
+                  <column datatype='real' name='2005' ordinal='27' />
+                  <column datatype='real' name='2006' ordinal='28' />
+                  <column datatype='real' name='2007' ordinal='29' />
+                  <column datatype='real' name='2008' ordinal='30' />
+                  <column datatype='real' name='2009' ordinal='31' />
+                  <column datatype='real' name='2010' ordinal='32' />
+                  <column datatype='real' name='2011' ordinal='33' />
+                  <column datatype='real' name='2012' ordinal='34' />
+                  <column datatype='real' name='2013' ordinal='35' />
+                  <column datatype='real' name='2014' ordinal='36' />
+                  <column datatype='real' name='2015' ordinal='37' />
+                  <column datatype='real' name='2016' ordinal='38' />
+                  <column datatype='real' name='2017' ordinal='39' />
+                  <column datatype='real' name='2018' ordinal='40' />
+                  <column datatype='real' name='2019' ordinal='41' />
+                  <column datatype='real' name='2020' ordinal='42' />
+                  <column datatype='real' name='2021' ordinal='43' />
+                  <column datatype='real' name='2022' ordinal='44' />
+                  <column datatype='real' name='2023' ordinal='45' />
+                  <column datatype='real' name='2024' ordinal='46' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exp-10_world_gdp_data' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0g1m2pv1565ywr18xfwzj1tmuqbo'>
+            <column datatype='real' name='[2006]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2006]' derivation='Sum' name='[sum:2006:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Longitude (generated)]' field-type='quantitative' max='30042593.734029807' min='-29922259.144097477' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Latitude (generated)]' field-type='quantitative' max='16771542.33550394' min='-17997069.995441124' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+              <text column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2006:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Latitude (generated)]</rows>
+        <cols>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{A9279893-1F4E-4EEE-9AF2-8CF4CCB46107}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exp-10_world_gdp_data' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0g1m2pv1565ywr18xfwzj1tmuqbo'>
+            <column datatype='real' name='[2004]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2005]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2006]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2007]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2008]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2009]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2010]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2004]' derivation='Sum' name='[sum:2004:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2005]' derivation='Sum' name='[sum:2005:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2006]' derivation='Sum' name='[sum:2006:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2007]' derivation='Sum' name='[sum:2007:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2008]' derivation='Sum' name='[sum:2008:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2009]' derivation='Sum' name='[sum:2009:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2010]' derivation='Sum' name='[sum:2010:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2004:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2005:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2006:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2007:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2008:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2009:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2010:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]'>
+            <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Belgium&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</column>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Multiple Values]</rows>
+        <cols>([federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk] / [federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names])</cols>
+      </table>
+      <simple-id uuid='{1F64DADB-DD78-4AD5-8500-412D4AAC45C6}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exp-10_world_gdp_data' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0g1m2pv1565ywr18xfwzj1tmuqbo'>
+            <column datatype='real' name='[2010]' role='measure' type='quantitative' />
+            <column-instance column='[2010]' derivation='Avg' name='[avg:2010:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]'>
+            <groupfilter function='level-members' level='[:Measure Names]' />
+          </filter>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;India&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Nepal&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Romania&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Singapore&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;South Africa&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</column>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+              <lod column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[avg:2010:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{BEEE4B98-5DC9-4302-9043-F7490E127E94}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exp-10_world_gdp_data' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0g1m2pv1565ywr18xfwzj1tmuqbo'>
+            <column datatype='real' name='[2016]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2017]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2018]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2016]' derivation='Sum' name='[sum:2016:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2017]' derivation='Sum' name='[sum:2017:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2018]' derivation='Sum' name='[sum:2018:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]'>
+            <groupfilter function='union' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2016:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2017:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2018:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Bhutan&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Costa Rica&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</column>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[Multiple Values]</rows>
+        <cols>([federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk] / [federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names])</cols>
+      </table>
+      <simple-id uuid='{466EF95E-601C-4753-87ED-DD6A6AF9EBF3}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Exp-10_world_gdp_data' name='federated.0g1m2pv1565ywr18xfwzj1tmuqbo' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0g1m2pv1565ywr18xfwzj1tmuqbo'>
+            <column datatype='real' name='[2004]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2005]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2006]' role='measure' type='quantitative' />
+            <column datatype='real' name='[2019]' role='measure' type='quantitative' />
+            <column datatype='string' name='[country_name]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[2019]' derivation='None' name='[none:2019:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[country_name]' derivation='None' name='[none:country_name:nk]' pivot='key' type='nominal' />
+            <column-instance column='[2004]' derivation='Sum' name='[sum:2004:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2005]' derivation='Sum' name='[sum:2005:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[2006]' derivation='Sum' name='[sum:2006:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:2019:qk]' included-values='in-range'>
+            <min>-0.59999999999999998</min>
+            <max>4.0</max>
+          </filter>
+          <filter class='categorical' column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Algeria&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Estonia&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Fiji&quot;' />
+              <groupfilter function='member' level='[none:country_name:nk]' member='&quot;Mexico&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</column>
+            <column>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:2019:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2004:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2005:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+            </encodings>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2006:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <lod column='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2004:qk] + ([federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2005:qk] + [federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2006:qk]))</rows>
+        <cols>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{AB1803ED-B09B-4857-8BF7-36DFFCFC15AF}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2EC444B4-7F82-496D-A2E3-41407158B200}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]' type='color' />
+            <card param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]' type='highlighter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</field>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{3BFD6F6F-3766-4956-8977-CEACA1E8290A}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</field>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1FE28CA1-95EE-4AEF-BAA9-250916AC6E5F}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</field>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F3C9612F-5201-412E-A0B8-E5307A0DAC53}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]' type='filter' />
+            <card param='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]' type='highlighter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight field='[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]' pattern='2004' type='highlight'>
+          <color-one-way>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[:Measure Names]</field>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:2019:qk]</field>
+            <field>[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[none:country_name:nk]</field>
+          </color-one-way>
+          <bucket-selection>
+            <bucket>&quot;[federated.0g1m2pv1565ywr18xfwzj1tmuqbo].[sum:2004:qk]&quot;</bucket>
+          </bucket-selection>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F4232BA8-458A-4874-8583-3DFA313B836C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 2' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 3' width='192'>
+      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
+      AyDRGACJ9v+DRCq25xDnGwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 4' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAbjElEQVR4nO3dZ3hc133n8e+5UwEMeh30RnQ2EAAJsIpFpCRajNW8Wm1R5MiStVIUJ+v1
+      xs4+SdaPd715kbU3TiLb8qO4KLHWEhVR1WIRewM7SIJoJIhCFKIPBtPv3RegaXEligAJTD0f
+      viNx5/wHnN/ce+459xyhaZqGJEUgIYRQAl2EJAWSDIAU0YIiAHa7PdAlSBEqKAJgs9kCXYIU
+      oYIiANLt2UeucbVvNNBlhC0ZgHmjMTHcx6XWDqbcPjTVS0/HRc41X8Gnamiqj4mJCVQNPE47
+      E1MuPK4pJu1O+rs66OobRvW6Ob/3TX62fT9Dw2N4PW7GbXbcUzYGrg8zNj59vNsxyYTd9dkS
+      VC+j4zYmR/ppu9yFy6uiaRqjAz1camlnwuEGTWNyYgzb2DCtbZdxer30drbTNzSBBqg+D20X
+      ztDePYgahvcL9YEuIDxp9JzbzQ9e30dpURZlDVsxXfktb58aIt1o48OsNfzptoX85Ke/4dmX
+      /5jBI9v5YKiIrbmD/O0vj1FZnsmFSx08/9If09jURufgIDv3mti4LINXth9B9DVTvH4bHYcO
+      8u/+83/hwva/x1DzH9i0yHprGc5e/vKb/4viRZUMXblAydaXeKLMy6u/OUC83kFTn57vf+d5
+      /ulvv8OopQIx3MI1TyKVuXE0dY7z13/93zjxxt9wwWVFHXiDpY+8wOYlOYH5lc4TeQaYD5rK
+      R+/9lm1f/QZ/9OxzrCxNZfeB0zz7J9/k5W/9OROHP2JY8zE1NYWmgdfjxOHy4PO4KGl4iK+/
+      8Dy1+Uk49UlsbFhCee0mnnx0CzGKl4tnTvHlb3yPr2xZz8qKaHYfa+fo+VGqyzI+tw4tqZiX
+      /tMLPLm1nomRCfSpC3igfhHJaRk4ejoYcbnxKUa+8ocv8EePbyCrvIEXnv8qqUYPdtsV3j1q
+      47GHN7F5XTXHDhxD9f9vc17JAMwHDYQiUISCEAIEIHTodBoCBUVo3HI18emxSCEQAqYPYvr4
+      T/10/sJVlFtjEUKwfP0Wzu77Lfry9SQbxW3LuVkD0Lz7dbY3DrK0bgVZidE3fmC6XRA3/vyu
+      LoHPPsz58xcYcMfy4Poabt9KaJKXQPNBUVi/YR3/8LP/TXOxlaLah1hZV8rPX/kpWcYhzEvX
+      k6I34hq+zM9/+grD7SeJXlb6uS+VXlBK+2/e5NcJbtYvTLrl36IyyqnQ/4hFW16YcWlCURi7
+      3sOJgxN0Dd/h9rMhg80rszjX0k1xisKkkkp1ZX5YhUAEw1SI/v5+MjI+5xQewjTVx+jQAGN2
+      N6kZWcQYVHq7OrF5DBQU5hGlF4wODTA66SEhPgbFGE2M3seUV0+8xYRtfAxjdBwmvWDwWg8O
+      zUhmeiK2KTeJcbE3zhIab//w23zppe8xOdjG9rd24bhZgYE1W7eRGWsmOSket2MSp2rAYtLo
+      6b6GLjqOKL1CXGIC9vFRouOSEV47k26FBIuR0dFxLPEJKD4XfX39eNCTkpaOJcoYNgEQQggZ
+      gJDl4aNfvEKrvoSXnrwf0PD5br1CV3Q6FBEuH9e5JwNwg8ftRmcwyA9LhBFCiAjrA7g5vnsf
+      E0IHmkZyZhGLy/M5c/QIZQ2ridXfPgCq18310QnSU1P8WG+AaD6uXDpHe/d1FL2RRXWrSLXc
+      6aPio79/mPT0NL7oe8Qx0cveT85itJjRm6Kprq0j1uTm7KlWKhYvwqCb03dyRxF2F8iHR42h
+      Ye1a1qxaga3zLENTYJ+04/E66enuxenxMX054QOmr+V9PhWXfYzG02dxuVzTA1k+LyNDg0zY
+      nWg3f87LcP81RmyOL6wi2I31ttI2BGvXb2Dt6hXEmxXQVIb6uugf/v20FbfDxvXrI3hUDZ/X
+      wbGjjThdLrw+FTSVidFhhkdtt9zx8npcJGWXsW7tGhYVWDh8/BJgZEFpMXoF0DTsE6OMTzrQ
+      tOkvnuHrg0w63MzHpUqEnQGmRzanpqZQJ67j1CUQawI84xw7chJrvI5TF7t4cPNiDu4/x7r7
+      VjDedY6myRQyPJ30XL3K8ePRlFcvY/zKOca9Rsb7jpC6cC3Zaif/uv8yVRWF9LYeYtWjj5Ns
+      CPS7vRsaPVc7Ka7YgFGvA3SgeTl1YDdOSw5RzhbaooqozYUPj3RQlJNM7/AkGeYxenu7aWw8
+      QX7ZQqKdfXQMTKG4xzmrT2N9XcXNFgQCoSiYoqLANwV4OdN4iprVDbQe282gmoBFgZJli7l2
+      8RQuXTQDVw5StvpB8pPMc/puIy4Azslhmi+cR3N7iEmIR2gaGOKpX91Agt6Ffdc5fGhoN8f9
+      NTRNI6+kirxRldWr69E0DaM1G1ffAF6zQlffCFlpCkVV1dQsySfRNcykh5ANgNfrw6D//UfD
+      5xhn0JfA/dUVCG8Re/YcxptfhNGgIyouBavVisWcRl5uH6tWrUQR4LKrJNt7GR3Vc31o6FOv
+      76Pl9HGuth/BFJ/JmnVrAC+apqH6nHRNKDywpRYBaJqGlplD78AgFqOX7uv2OQ9AhF0CQUyC
+      ldoV9axZs5o47wC9I84ZH/v7ISIPR4+eJNmaS1lxPnpdOP0aFVJSk+nvH7z5N0IIBNqN8brp
+      LwRjYi7rG5agOcc4tP84buD390d9nG08DpZUSkuLiYsxfur1dZRWr2TjymoUITDd0u8StwwK
+      qt5RGk+0kJFdQElhNrp5uEcRcWcA20gPB/fuRfF5sE0pbKg10/2ZnzLiGL3K4cMa49faMRSv
+      Q280I2yDHDh0jPLFC/E5bXS0NOMZv4YnpToA72T+WAsradmzh919yRjwULS4nsyoKfYePILB
+      OUZMZjnu4R5On7+MXg8+YUBgIlY3ycHDRykoKUNoHrqvtNPnnWR06rPf2onZpaxSBB9/vJdN
+      9zcAIHQm8pIFH+/aR7TeSGVdKU77CK2XLmIfvIy5/PMHC+9FhN0G1fB5fag33rKi06FTFHw+
+      H4qiIASoPg2hU/B5XLjcPowmI4qiQyfA5/PidHswm6PA58Hp9mIymRDKjekNmkBRBKrqQwjd
+      F94NCXaq6sPldILOgMloQGgadts4qiGK2CgToOFxu/F4VUxRZvSKgqp6cTpcGM1RKKg4nE70
+      RjN6nYJOmT5LapqKpoGiKDcue3woOh2aqiEUBVBxO52oQo/ZZJj+f/BqmExGFKGgKHP3S/3M
+      OIDdbg/IwymTk5NYLBa/tytFNqvVKgfCpMglV4WQIp4MgBTRZACkiCYDIEU0GQAposkASBFN
+      BkCKaDIAUkSTAZAiWsgGIAgGsKUwELIBeOdgC63dw4EuQwpxIRuA9t4RfvjmUa6PyaXVpbsX
+      sgF45qGleH0aP3v/NC63N9DlSCEqZAOQaDHz0qN1nO0Y4J1DLajhuHSxNO9CNgBCCCrzU3ly
+      QxVv7WvmdHt/oEuSQlDIBgCmQ7ClrpjlFVn84782Mjgq+wPS7IR0AACMBh3PPLiUKJOBf3zn
+      BE7ZH5BmIeQDAJBgMfPyY8u5dHWI3+y9KPsD0oyFRQAAijIT+cMHl/D+kVaOXuyRA2XSjIRN
+      AIQQ3Lc0n9WLcnn1vVNcG5I7T0p35peH4p22YVraOvHeaCk2OYvi/Iyb6ZvLh+LHJ5189xf7
+      Meh1/OXTazEbI27pI2mG/PZQvMFsIa+gkMLCQlJiNK72Dc/bJgvxFjMvfrmO7sFxfrXznOwP
+      SF/ILwHQGUwkJCaSEB9L/7UhKisWzOsuI/nWBJ7duoydjZfZd7ZT9gek2/Lr9YFzrJdxfQZ1
+      8dNrRXo8HgBUVcXtds9pW8vLMmheksfPPzpLZlIMBdaEOX19KTz4NQDnT5+jvGbLzW9/g2F6
+      +WRFUTAajbc/8C49df8iugYnePX9M/zVM+uIMc99G1Jo89tdIJ+th37NSna8/9YMj4028fy2
+      GobGHfzTh2dvrgkqSb/jtwDYp3zU1y/x+w6DuenxfO3havafvcquE5dlf0C6hd8CEJeeR0pM
+      YG5JrqjI5sEVxfzy43PyIRrpFmEzEPZFhBA8cV8l+RkJ/Pjdk4xNznxTDCm8RUQAAMxGPV/f
+      VsOE3cVrH5z5zJ66UmSKmAAIIchMieW5h2s4erGHD4+1y/6AFDkB+J2aUitfXl3GP+9q4uLV
+      oTsfIIW1iAuAEIJH1pRTlpfCj985wdD4VKBLkgIo4gIA0w/RvPAHtTjdXl774Axujy/QJUkB
+      EpEBAEiJj+bFR+o41dbHjkMtsj8QoSI2AABVhWk8vq6CN/ddpOny4J0PkMJORAdAEYKt9SVU
+      L7DyD283ykW2IlBEBwCm+wPPPbwMBPxkx0m5yFaEifgAwPRDNH/6RD0XOq/z5r5mfKocJIsU
+      MgA3LMhO4qlNi3jvSCsnLl2TneIIIQNwgxCCTTWFrKjI5pUdJxkck+MDkUAG4FOMBh1Pb1lM
+      fIyJH20/jssj+wPhTgbg/xNvMfONx1fQ0TvC6zubZH8gzMkAfI68jASeeWgpOxsvc6ipW/YH
+      wpgMwG2sW5LPmiV5vPbhGboHJwJdjjRPZABuQ69TeGrjQlLjo/m77cfl+kJhSgbgC8TFmPiP
+      WxbT2TfGpS45dTocyQDcQUlOMtYUC4fPdwe6FGkeyADcgUGvY3l5FicuXZPTJMKQDMAMNFTl
+      MDQxRYtcUSLsyADMQH5GAhlJFrnvQBiSAZgBIQQNVTmcbR/A7vQEuhxpDvktAJrqpvXCWU6e
+      bmLU7vJXs3NmRUU2g2N2Ll8bDXQp0hzyUwBUTh7Yg8ecTK41BZ8v9DqTmSmx5KTGcby5V14G
+      hRG/BMA30cuIkkmBNYGY+CSSY6P90eycMhl01JVncbK1jyl5GRQ2/LJY59TEOH29bTT6hpm0
+      2bCWLmNpSRbeedwfYD4sLkxl+/5m2rqHqMhPCXQ50hzwSwAMRiPWgkrWLC9Dc4+x+5PzeEqy
+      MM7z/gBzrSArmZy0eI639LGkJDPQ5UhzwC+XQKbkTFy9bdjcKm67DdVoRuePhueY2ainptTK
+      kQs9cm5QmPBLAITOwqYNtTTu+ZB9p7uoW744JAMAUFuWxZTTw4VOuYxKOPDbgv3m+Aw2bHnI
+      X83NmwJrAtZkC4fOd7OwMD3Q5Uj3SA6EzZJOp7CiIptTrX04XPJuUKiTAbgLDQtzGB530NIl
+      5waFOhmAu5CTGkd2apycGxQGZADu0sqqHM52DGCbCv7xC+n2ZADughCCuooshsan5NygECcD
+      cJcykizkp8dzrFleBoUyGYC7ZDLoqC3P4lRrv5wiHcJkAO6SEIJlJVbGJp10XBsJdDnSXZIB
+      uAc5afHkpsdzuEk+MB+qZADugdGgo6Y0k2MXe/HKfYdDkgzAPaoty8Tp9nJebrEUkmQA7lF+
+      RgKZqbEckusGhSQZgHukKIL6yhzOtPdjd8hBsVAjAzAHGqqyGZlwcEnODQo5MgBzwJoUS35G
+      gpwbFIJkAOaAENNngabLA0xMhd6SL5FMBmAOCCGoKctiZMJBR6+cGxRKZADmSEZSDIXWRHkZ
+      FGJkAOaIUf+7uUFy3aBQIgMwR4QQVJdkMOlwy1WkQ4gMwBzKTo0jLz1BbqYRQmQA5pBBr6Ou
+      PJPGS9dwe3yBLkeaARmAOVZTmonL4+Xc5YFAlyLNgAzAHMtNjycnNY7D57uRN4OCn98Wxmo6
+      vpfrkxpCQG7pEooyE/3VtF8JIaivyuGDo21MOlzERpsCXZL0Bfx0BvDRN+Jk5erVrFmzhoKM
+      BP80GyD1ldmM2pxcuiq3Vg12/jkD+CZw2DUGBvqJjUsk/sb+AJ8eMAqnwaO0hBiKMqcHxZaV
+      ZSICXZB0W/4JgGKhurqEKbuNy+dPYshaQsPCPHy+6Tslqqri8YTX4NGKiiw+PNbO8Ogk8RZ5
+      GRSs/BIADT3Z+YUIISjOTOKjxk408tDrp5sPlf0BZqO2PIs3PrlI5+AEtUlZgS5Hug2/BMA9
+      McihxiYscfFMDPVhLakL+9tP6YmW6cugC70sK81EEfJCKBj5JQCmuDRWrV7J1JQTXWUVMdFm
+      fzQbUAa9Qm15FjsOteBweoiJCq8zXLjwzxexEBhNUSQkJhIbExUR34ZCCKoXZOBye7ko7wYF
+      rXC/EgmorNQ48jISONTUFehSpNuQAZhHep3C8htTpJ3u0NsbORLIAMyzmrJM3F4f5zrk3KBg
+      JAMwz7JSYslLT+BQU3dYDfaFCxmAeSaEYOXCHM5fGWTCLh+YDzYyAH6wvCKLcbuT5i55NyjY
+      yAD4QUpcNAuykzl6QT4wH2xkAPxAURQaqqYvg0ZtzkCXI32KDIAfCAFLF2Rgd7hp7ZEPzAcT
+      GQA/SUuMoSgriaMXelBVeRkULGQA/MSg090cFHO4w2vqdyiTAfATIWDJggx8qkZTh9xMI1jI
+      APhRZsr0KtJyM43gIQPgRzpFYUVFFmfa++XyiUFCBsDPasoy8Xh9nO3oD3QpEjIAfmdNjqUw
+      M1HODQoSMgABsLIqh4ud1xmdlINigSYDEAB15VnYHG6a5ZNiAScDEACJsVGU5SRzTM4NCrhZ
+      PRQ/3N3Mux9+QtrCtWS4ekmvXktWnFzzZrb0OoX6qhze3HuREZuD5Lhov7bv8fqw++kulCIE
+      ligjihKcz4HPPADu6/zw737F6k2ruNpzldy4Pvaf7eXJ1YXzWF74WlKcwa8+PkdL1zANVf4N
+      wO6TV/iX3ef9cvbR6xS++lA1KxfmzHtbd2PmAfBM4ovOpm5pBQMHzjNpm8Bnlqfvu5WaEM2C
+      7CSOXOhhRUW2X78ha8oyiY02+SUAO090sP1AM0sWpBNjDr6lYWYegOhcNlXCN/7sO4zY7OSU
+      NvAX3wnOVIeC6c00svnnXU04XP5dNyglPpqUhf4562SnxvFff7KLoxd6WF9dgAiyJXGENuOv
+      AQ3Vp6JqKl6visGgR1GUOXlD/f39ZGRk3PPrhJre6xN868e7+Pq2GlYuzA10OfNCVTV+8u5J
+      mi4P8v3nNhIbHTxnASGEmEUn2MYvf/AKXTc2gnY4ptj2zDdZXpw041dw2QbYd/AMdfdtJiH8
+      F4e7I2tyLIXW6UGxcA2Aoggeql/AofPd7DvTydaGkkCXdItZBCCaB558CveNueyHd7yOe1ZN
+      qZw5fgqPz4HDC+G9Q8DMKIpgRWU2/7LrPLap8N1MIys1jnVL8ti+v5n11QVEmw2BLummWYwD
+      6IhPTCI5OZnk5GRy0qNobuud8dHXW0+iZi0iPTp43nwwqCmdXjfobHv4rhukCMHWhhI8XpWP
+      jrcHupxbzOIMMMYr//1/0mGfHr43xabxtZeLZnSkZ3KQ451ONqxN5ky3D6/Hg6bp8XqnV0tT
+      VRW3e3bnk3CREGOgJDuJA+c6qS1ND7pO4lxJjDGyua6QHYdaqK/IJDkuKtAlATMKgMr48DCT
+      TjePvfjyLf8SHzezDs348CB64eFE43E6r/YyFnOJtLpKTIbps0E47g8wGysX5fLGngvYnD5S
+      4v07JuBP21aV8XHjZXafuspTmxYGRdhnEAAvjTt3cLj1s5c7W556kbqiO3eCU/Kq2JwHoGJ2
+      j5O1aCEmv23PF/xqSjN57YMzNF+9zupFeYEuZ95YooxsW1XKe4db2bCsAGtybKBLmsltUA1V
+      1T530EQoyiyXOtdwOR3ojdHoPtX7iNTboL/j9al89xf7sUQZ+bMn6oN22sBcGJt08q1XdrK8
+      IpunH1gS0KXyZ3gbVEz/h6jj/MWL3yItz8qgLgPTSAebv/Zt6vJncz9HYDKH7yn+bukUwaNr
+      yvnuL/ZzdWCMAmt4biELEB9j4k8eX8FfvbaPstwUGqoCO5g687tArlGwVvP4Q2tYtKief7tl
+      KW2d8uHuuSCEoMCaQFpCDCda+gJdzrwSQlCSk0xdeSZv7LmAx+sLaD0zD0CUlcIk0FsL6Nj/
+      Oj/6v/tIio+Zx9IiiyXKyJMbqijLTQ50KfNOpyj8waoyBkYnOXgusJuHzGgqhKaqoCh43W50
+      BgNT4yNMuiE1JQndHFyvRnofIBJpmsb/eesYHb2jfP+5jQEZHBNCiBmdAZr3/ZrnXvomr77+
+      Fi2d1xAmC+mpc/PhlyKTEIJ/s76KgVE7e05fCdiDQTOcDKdhHx3k9OnTnDx+hAG7Qpo1h4cf
+      e4LCNMs9FyHPAJFJ0zReff80p1v7+N6zG0iM9e8EsRmfAUAQk5jOyvvu598//Qzraxdwbt8O
+      jraE7/C9NP+EEGytX8Ck083eAJ0FZjQcZRvsZOfuTzhw4DCG5DzKKxfx7b/5e7Kt8ltbujfp
+      SRY2Livk3cOtrK8uIN7i37PAjAIwdv0anpgc/vx//IDkuCgUoRAEo9hSGFCE4IHlxew7c5X3
+      jrTx1KaF/m1/Jj+UU9nAVx7eSFpCDDpFfviluZWaEMPmuiI+PNbG8ITDr23LZVGkoLC5rgiz
+      Uc87By/hz66ADIAUFOJjzHypoZS9pzu5NjTht3ZlAKSgsbmuiCiTgR2HWvy2i44MgBQ0TAYd
+      j60r52BTN539Y35pUwZAChpCCOorc0hLjGHH4RZ8qjrvbcoASEElxmzg4ZWlHD7fw9X+8Xlv
+      TwZACirTZ4FsCjLi+bUflm+UAZCCjtmo55E15Zxp7+fiPC8hLwMgBaVlpZkUZyXx1t6LeH3z
+      1xeQAZCCkl6n8JUNVTRdHpzXNZNkAKSgVZWfysKiNN4+0IzL7Z2XNmQApKCl0yk8traCtp4R
+      Trb2zUuHWAZACmolOcnUlGby1r5m3PPwAL0MgBTU9DqFh1eWcG3IxrGLM1+Ldqb8EwDVy5Xm
+      M+zeuYuDx84w5Q7sUhhSaCnJSWZFZRZv7LmAyzO3fQH/BMDrRI1JZ+369ZSkwMFTzX5pVgoP
+      QggeWVPBqM3B7pNX5vS1/RMAo4WiXCtC8zA+6SDOcu8P0kuRJSctjtWL83j/SBvj9rnbYNxv
+      S9RO9F/h8Klz2N0mVq1fCoDHM71VZyQvjy7N3JdWFHHg7FV2NXbwpYYFc/Kas9gj7N5pmopj
+      tJf9p6+xccPym+mTy6JIM6FpGj//7VkON3Xz/ec2knSPewzMYlmUe2Mf7ae5tZ2BwesMDAyg
+      mKLk7Sdp1oQQPLh8AV6fyseNHXMyLuCXz2FUbCLRioeBgQGmRAKr6yplAKS7kpoQzf21RXxw
+      tI1R2733BfzyOVT0JvKKy1m8aBGVZcVEGXX+aFYKQ0IINtUWYjLoefdI6z2/nvwilkJOUmwU
+      D9YX8/HxDgZGJ+/ptWQApJAjhGBzXTExZgNv77+Eeg99ARkAKSRFmww8sracA+e66LqHRydl
+      AKSQtWZRHomxZt470nrXD9DLAEghK8qk59G15Rxs6uJK39hd3RaVAZBClhCC5RXZ5KbH89be
+      i3e1pKIMgBTSok0Gtq0s5WRrH209w7M+XgZACnm1ZVkUZSXxxicXZn2sDIAU8owGHU9vWUxu
+      Wvysj/XrZLjbkZPhpEDw22Q4SQpWMgBSRJMBkCKaDIAU0f4ftVw9We+P8FYAAAAASUVORK5C
+      YII=
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 5' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABYlAAAWJQFJUiTw
+      AAAYRUlEQVR4nO3daXAc553f8W9Pzz0ABsDgPkkChEjwPiRSpClR4mGLktaR14dWtnzI663N
+      VrKplDd2KpVytpzUZjdbcSqVqvXGsZ31oSOyy/fKOniIEi3RpHiBl3iCBIiDAIEBZgZzdveT
+      FyAlSiZ4YBrEHP9PlV4IIB40gP51P8/Tz/NvTSmlEKIIaZqmOWb7IISYTRIAUdQkAKKoSQBE
+      UXPe6IMyLhbFYsoAnDlz5m4fy4wzDAPLsnC73bN9KCJHaMU0DRoOh0mn09TW1s72oYgcINOg
+      ouhJAERRkwCIoiYBEEXthrNA4uaUUqQyJuFogolEhrRhopTC7dLxeVxUlvrweZxomjbbhypu
+      QQJwh+KpDAdPDXDi4jBnL40yPDZBLJlBKUXA66ay1Et7UyULW6tZ2VFPMOCRIOQwmQa9Ddd+
+      Rb1DEZ7ffpRjF4aJTqS42S8u4HMxr76Cz21dyj3NIQAJQo7RNE2TANyGjGGy52gPz752lOGx
+      +B19banfzZMPL2bTqrl43dItyiXyHOA2vXOqnx+8fOSOT36AaDzNCzuPseNA903vGGJ2SABu
+      QilF79A4z20/RjianHY70Xia/7frOGcvjco6qxwjAbiJeMrgp6+fpHdoPOu2IhMpfvjyEaLx
+      tA1HJuwiAZiCUoozvSMcPX8Zuy7a3YNjHDg9IHeBHCIBmIJhKk73jjAaSdjWZiyR5uSFYZJp
+      w7Y2RXYkAFNIpjMcOXfZ9oHrmb5RRmwMlciOBGAKGdNiKByzvd1wNEEimbG9XTE9EoApWKZi
+      fCJle7sTiTQpw7S9XTE9EoCpaFf/m5GGRa6QAEzB4dAIBry2txvwufC4dNvbFdMjAZiCS3dQ
+      WxGwvd3JlaIu29sV0yMBmILP42JZW63tHZb5TZWEynw2tyqmSwIwBd2h0dEcIhT029Zmic/N
+      wtZqvG5ZhZ4rJABT0DSN+U0hlrbVYtcCzraGClbdUy8rQnOIBOAm/F4Xf/zgQlpry7Nuq7zE
+      y+c/toxSv8eGIxN2kQDcQlN1GU9tXkxlFv32Mr+Hzzy8iHkNFTYembCDBOA2rOyo55lty6mr
+      LLnjrw0GPHx2y2IeWjFHngDkoALZEaZQSqGUhsMx9WmWbWW4S0MRXth5jKPnhxiPJW+6TqjU
+      76a9sZLPblnC/KbQtL6fmFkFsSVSGTEuHO+i6/wgptIpCbWy5iPLCd7gWZMdpRETqQyHz17m
+      5IVhTl8aYSg8QSyRxlKKUp+byjIf85tCdM6pZnl7HaV+twx6c5SmaVpez8cpM86pt3eyt09n
+      9YqleDWT2PAgV+IQLJ2Z7+nzuFjb2cjK+XWMxZLEUxkyhvVeWRSv20l5iVf2/+aJvA7AaM8J
+      Dg9obNm2lcayq09XO+6Z8e+raRoet5PaaYwJRG7J60HwcO85fHULqS6VpQVievL6DjAeHsHX
+      4uLCwTc4dPwMZtkcVq9ZTXtdGQ5Nm3LrYZ4Pe4SN8joA4b4z7D+/neSKpaxYu47IwDm2/+i7
+      9HziKzzcXoYGpFLvr+nPZDJkMhkSiex3ZCXTBqORBLFE+mppRHC7dPweF6EyH36v3JXyQV4H
+      wB9qZu3iJ9i8qHJyjr1jAe3Vimf3HOXe9vUENQ2v9/0lzYlEAqUUfv/01/fEkxneOdXPiQvD
+      nOsbZXg8zsR1pRErSr20NVSwsLWa1QsapDRijsvrAIQqQpwMj2GoClza5A6W0tY5lG/vJwkE
+      bfo+17pMFwfHeX7HUY5fGCYWT//Bc4CxWJKxWJLugTHePn6JnQe7+dzWpSxorZrcXyNByDl5
+      PQiumTuHxLmj9IQnuznKSnPl5CmiTQ3YOT9jmBa7Dl3gv/zoDfae6CN6g5P/wyaSGY5fGOZv
+      fvQmv3nrNImUIWOPHJTXd4DKpmUsrH+NPS//mtOhMlQqxpWwwUce6cDOrSz73+3nh68cmVZ1
+      uGgizYu7jqMBj67rkOUQOSavA6D7gizb8FEaBgfpG7yM8jWzeE0jTTX2rLhUStFzOcJz24/a
+      UhpxflOIe1pC0hXKIXm/FOJO3OlSiIlkmu/86gC7j1y0pTrc4rk1fP2p9ZQFZEl0LpDq0Deh
+      lOJ07yhd54dsLI0Y5p1T/TIWyCESgCkYpsXp3iuEbaziNpHIcPLiFRJSGjFnSACmkEwbdM1A
+      acSzfaOMjktpxFwhAZhCxrS4HJ6wvd1wNEE8JaURc4UEYAqWqYjMQGnEa0snRG6QAExFm5kn
+      txqaPAvIIRKAKegObUamKwM+F24pjZgzJABTcOoO6irtL40YKvPhl9KIOUMCMAWfx8XStjrb
+      imJd094YyqrEirCXBGAKukOjoylEqMze0oidc6qkNGIOkQBMQdM0OporWd5ei8Om20B7UyWr
+      OhpkLVAOkQDchM/j4hMPLKS1LvudBeUlXj6/dSklfrcNRybsIgG4hcbqMp7avCSrkuZlAQ9P
+      blrEXCmNmHMkALdhZUcdX350BQ1Vd15sqKLUy9NblvDQirky/5+DZDn0Hbg0HOHFXcfpOneZ
+      sejNSyOW+T3Mb6rkqc1LaG+qnN4Bixkly6HvUFN1GV/82HIWzalB16f+1TkcGm2NFXzxkeW0
+      NUq3J5fNUAAUyrKwrMK4uSilsJTifH+Yb/9iP0fODmKY1pT/3rIUp3pH+PYv9nP8wjCWpWQP
+      QI6aoS5QlOM7d3KxbDXbVjfa3/w0TbcLlDZM3jxyked3HGN4LH5HX1vic/PphxaxZfVcfB6X
+      TIHmkOyL46bGOXXyBH2jH17fPsa+F1/kRGgYb2Qenuo2Vi9sxuPMzx7X/pN9/PCVLsZid74v
+      OHZtU7wGj8mm+JyTXQBiA7zyk//DPx8cxPmBuvwWicg4Kf1F/vthFzUbvkRnW2PeBUApxcXL
+      4zy3/di0Tv5rYok0L+48zvzGyskaQXIXyBnZBcCh47R05m34FF/8+EbaGipxOQCGeenv/xt7
+      G5/mm08txeHyEPDl3wrIeDLDz3afpO9KJOu2ook0P36ti6/9yXqCJfa/gFtMT3aX5NJGHvnU
+      kyzKHOQf/9d3+OWedzHcAYLBUnxuJy5PgGAwSKnfa9tygrtFKcXpS6Mc7bZxU/zAGAdOD8iA
+      OIdkdwdw+pm78mH+dN5CVr35Ei/87H+y/3f38cxfPEomz2eADNPiVI/Nm+KTGU5eGGZtZ5MU
+      z80RNixL1PCWN3D/43/KfRu38ssffI/v/PU3GO0bpqkl+9ZnSzJtcPT8DG2KjyQkADnC1nW5
+      emkLT/zL/8Dq42+xfdfv0dvy9yHQjG2Kv/paJZEbbAmAUgrLNDBNC4WipmMtn25djuUMoJTK
+      y1kP2RRfHLIOgJUa50zXIV5/7Vfs2n+a0WicjHLiC1axYs0mNm19gFUL51Hm1WdwDlyRTowz
+      2HcZR0ULTSEbdlzJpviikF0AzAhHX32Ob33vZXyd69n4+BJKfAFcpEkkJrh08i2+9de7efQv
+      vs6XNnXidc7Mn14puNi1g5d2HKV83Rf4wsa5Wbd5bVN80uYqbiWyKT6nZBWA5OXz/PNLOwg9
+      8q/5+mfWESrzoTsmr3DKMpgY2cyvv/8tnv/Nbp5YN5+60pnYDKKwIifZ35WhbWELY2rqNTp3
+      wqk7qK8sYcjmcUBlmV82xeeQrJ4DxCNjjIy6WbluEbXlfpyO92/vmsNJSVUzy1Yuxjfaz2hm
+      ZgZ+VmKEN1/eQ/2mj9ER9NjWvfB5XCxpq7V/U3xTpa37jEV2sgpAaVUtzQ0Odv98O+dGknzw
+      2msRHXiXHa/twaqfQ8g9A1d/K0Vv1zv0lKxi3Tx7Ky3oDo2OZns3xZf63HS2VuNxSxcoV2TV
+      BXJVzOWJP95K1//4Kf/+L3dQVVE2+YZ0wEjGCI+OME4tT/3lZir99ldCiA1f4NClBGvWL+BG
+      JayUUn/wlsh0Ok08fnsrOptCPpbMrWL3kR7seK43r6Gchc1BW95SKeyR3Vmpe2n9yOf5h84H
+      ePWXP+H3JwaJXR006oEQa9Y8wWP/YjMtQZf9Gw+sOIfffAOraj0hb4axsTixRIq0FmM8EsPn
+      9+N2OrJ6S6TfD9vuv4d3Tg8SjaezPuRPPNBJTag863aEfWy5LHsr5/BHX/p3/JEdjd2u1CAX
+      B1JojvPs3XMeMBnpHmSALt72TdC5bDUtldl1uyxLca4/TDpjz7z9iYvDLG2rxeGQidBckXUA
+      lDJJRcMcefPXbN/7LsPhcZJ4KausZdX9W9m4YTFVfjcOh83z3+4GHvmTJ68bd6TpVlcw6OTe
+      5W0ESrL70ZRSDIxE2X34AimbArCnq4d7FzTS3liRlw8HC1F2Z4mVpP/gb/m7v/8+PXoNDaEA
+      /kAVIRJEw5d46Z++yY9/NJdnvvpXPLaiEZedVz7dS2XV9cuKU4wGvHi1ckIV2XczlIKj54c4
+      3TuSdVvXDIzE2Hu8l7n15Th1CUAuyCoAmXA3P3vuJ8TmP85/euYTLGypxON0oAGWmWTw9D5+
+      /I//m+d/uoMNC56iKjCT899OqtpXsIKQLa2lMganeq5g2riq1VKK7oExxmNJQkGZCs0FWY1N
+      o8ODdPcpNn7qMVbMq8J79eQHcOhe6hes5dFt66D3LEMzvgBMp7Klk84WewaZqYzJ+YGwLW1d
+      r38kSiRu/xojMT1ZBSAQrKQmpDj+zilG4pkPLR1WpCODnDx+inRZNUFnfs19m6bFlRl4l9d4
+      LEUyJS/JyxVZdYE8VXPYsmk1f/uDf+Bv+g7QXleOxzW56M1MxxnuPcW+o4M8+OVnCOVZTUxL
+      KVIz8DbHVMbAsOxZriGyl90g2FXGsm1f5j83LeKnzz/LS7+7TDxjogDN6WHu4o382Tf+Dfd3
+      tuCZoYVwM8Whafi8LjI2L4n2up04b1JUS9xdWU6Dajh9FSxY8wj/cc0j9hxRjnDqDqqCftv3
+      BJSXePHJYricYcOlyGLk3EG2b3+d/e/2kjSuu71baXq6dvKLXV0k0vl123e7dNpmoJpzQ1Up
+      ZX773z0mpifLp0Vpune/wN999xdcGjdwuv2s/szX+NonV+B2aGCluXhoBz8/s4AN93Xic+fP
+      rd/jdrKgpYrXD18gY9gTXt2h0dZQQXAGXr4npierM9IMn+dXv3qFRPtTfPfZ7/ONL6zj1LP/
+      le/tukDi6jljWQaGTSfQ3eTQNJbMq2Fha7VtbTZVl3H/4uabFtYVd1dWf4lUdJzhsMm9m9dS
+      V1bFym1P88Wtrbzyw39iX/co+Xfaf1B1RYCNy+fY9k6vjSvm0FKT/dtmhH2yCoCuO3G5DCYm
+      jMlnAM4K1n36K3ykrIv/+/wrDI6nbC8rcjc5NI31S5rZuKI1q40xmgar72lg671tshAux2QV
+      AE9NMyvvaeDg9p1cSU2e6r6qdj77Z39O46ln+eo3v83bpy+Tz0VAvG4nT29ZysMr5k7rTuBy
+      Oljb2cRXHl9BQGoB5ZzsOqPuKtZt28YS7SJvnxgkDaDp1Hc+yJ//1VdZX36Zt945SzrPu7wB
+      n5unP7qUJzYsuKMZHI9L55E17Xxp23JqK0pkBWgOyv79AFaK8Mg4ylNKeZnvukQpkuNXGLwS
+      xvSGaK2rnPUVkNm+IimZNjjbN8ov95ziWPcQ6YyBaan3aodq2mS3ye3Umd8c4rH7O1g8r5qA
+      N7+eghcLTdM0eUfYNCilGBlPcPjsID1D44xFk1hKUV7ipT5Uwor59dSH5Iqf6yQAoqjJS/JE
+      0ZMAiKImARBFTQIgipoEQBQ1CYAoahIAUdQkAKKoSQBEUZMAiKImARBFTQIgipoEQBQ1+1/b
+      cjcpi2R0lP6By0QSBg6nm4q6ZpqqSuRVpOK25HUAxnqO8MbvT5JylREs9WAmwhzYd5T1T3yS
+      jgq5uYlby+sAZGIJapc/yMLmGkq9TiwjQc+bL/LqoV7aH26V/p24pbwOQPWidVxftUd3eigN
+      uLEiVl5XoxB3T+FcJFWGK+cP8dsjcdYubSS/irGL2ZLXdwAAlMI0kpx95zXeOBZl0YZtLKlx
+      X/1Udq9JFYUvvwOgTCZGLrHv9e2cNVvY8smP0lrx/tviNU3L6jWpovDldQDSsWHe3rWTK8Fl
+      PPnQKkpdMvkp7kxejwGGzh1hWGtj0wPL5eQX05LXd4DB7neJqEX0vnuMvus+Hgi1Mre5Ir9/
+      OHFX5PU50rjgXsb7E4RHrn+Xr4bprZdpUHFbpDCWKFpSGEsUPQmAKGoSAFHUJACiqEkARFGT
+      AIiiJgEQRU0CIIqaBEAUNQmAKGoSAFHUJACiqEkARFGTAIiiJgEQRU0CIIpaQQRAKQsjY8gu
+      MHHH8npLpLIyXDl/mO279tI3nsZX08HmrRvpqCuV4rjituT1HSA2cIJXd3bRuPFJvvpv/xWP
+      L3bw8s9fYyh1668VAvI8AIPdJ3E0r2LV3Co03UPLsg3cW3KRfd1S+U3cnvwOQP8AoeZm/M6r
+      HR69lEWdDVy8MIA1u4cm8kReB8AwMpSWBK7r72v4AwESI6PIPUDcjrwOgEPTcOhSB1pMX14H
+      QNP1yYK3133MMA1cJQE8s3ZUIp/kdQBClVUM9w+QvtbhV0nOvNtDQ0sDrlk9MpEv8joAdXM7
+      iJ8/xPkrE6BMxi4eZm9/kNXzy2f70ESeyOsHYRUti7lv/gA7Xvger+sOksrH0gc/SmvJbB+Z
+      yBcFUBvUIpOKcmU4RVltCL9Ln/IpsNQGFdfTNE3L6zvAJAcuT5D6ptk+DpGP8noMIES2JACi
+      qN2wC6SUoqen524fy4xLp9OYpkkymZztQxE54oaDYKVUQZ4kkUiETCZDKBSa7UMROcDv9994
+      EKxpGj6f724fz4y7FupC/NnE9MgYQBQ1CYAoahIAUdQK4EGYuB1KQTpjkEilyRgmlmWh6w5c
+      uo7P68bldKIV4UbqvAiAsgxSqQy624NTd1y31EFhGRmSySTJlIHL58fn9eB0FOFfcgqWpUik
+      M4THJ0ik0piWhVIKpUDTJic8dIcDv9dNRTCA1+3CUURJyO0AKJN4eJATxw6x99BlVj/+cdbM
+      q3rv02Yqxql9u/jdiT4sNAzNz4L7NvLQ8hbp2wEZw2RkPEY4EudGS76UmpzytiyT8ViCyESS
+      UDBARVkAl7M4NhrlcABMRrqP8MZbR9FCNZSXl+L40N9wrP8YB88kWPP451hS52X04n5+/pvX
+      aW37PO2ls3PUuSKVMRgejRKdSNx2vSSlFCPjMQzDpLqiDJer8EOQwxdKDW+ohfs3P8rHNq5h
+      Tk3pHxzs4NnTeNpWcE9dCZrDRWjOKtY2hzlwJlzURbIM02R4NELkDk7+a5SC8ViC4XAEyyr8
+      0gI5HAAHgWAVdXVVePUbH+bQlSGq6mrxXOvzax7a2lvp7+nHuItHmkuUUoxGJohMTP9JvgLG
+      YgnC0Rt3nQpJDneBbs0B+Pz+D3zM6XRiTMRJAU6lyGQy733OMAwMwyjIZR7XpA2Tsag9NTHC
+      kQncugOXM4evk1nK6wAowDRvcJvWtPdmipzO939EXdfRdR2Xq3B3DIdjSQzDnq5LOmOSSBv4
+      fQFb2stFeR0At9tLNBZD4XnvhJ+YiOGrLMfL5BSfdt2U3rX/1wu0lEo6Y5BK29v5S6YNLEXB
+      zgrl9b2tqrqK0d5LxM2rH1BR3j0xSOucBgrzz3VzhmmSMcxb/8M7kM4YN77LFojcDYCySCfj
+      RCMRItEoyVSSxESMSCRCLJ7CtKC+fRlW/wGOnO0jGh2j+8Cb7IvP4f42/63bL0CmqTBtnrkx
+      TNP2NnNJ7naBzCQXjuzmrSO9pK99bOhVTu6Fynkr2bR+NRX189m8IcrOt3/LsbiJXt7Alo9v
+      pqpwu/g3ZSmFZdk7a2NZqqBnggqgKoTCzCSIRk18wQDuDyyV+KBCrwoRmUjQNzRm6wnr0DSa
+      6yoJ+Aqv1l6BVIXQ0F1+yitn+zhmn8PhQHdoGKZ9AdB1R0GvDcrdMYC4Yy5dt322xuXU0ad4
+      EFkICvcnK0Iup47bZe9N3etx4SzQKVCQABQUTdMoDfjQHfb8WZ26gxKfV7pAIj9oGpT6PQT8
+      9gxYywI+Aj63LW3lKglAgdE0japgCZ4su0Jet5PKYOADT9ILkQSgAHncTmoqy6Y9HvC4nNSG
+      ggW7/OF6BTANKj5scizgxak7uDwaIZ5M3/qLrirxe6ipKMXrKeyuzzUSgALm87qprwoyPpFk
+      PBYnk5l6nZDb5SRY4iNY4rN9JimXFc9PWqTcLidVwRIqSn3Ekxli8SRpw8Q0TZz65LRpid+D
+      z+NGv8lT9EIlAShwk0vAweFwEiyZvMqL98kgWBQ1CYAoahIAUdQkAKKoSQBEUZMAiKImARBF
+      TQIgitr/B6zCA+Vk8zW8AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
