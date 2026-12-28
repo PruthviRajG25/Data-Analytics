@@ -1,6 +1,6 @@
 # Data Visualization — Power BI & Tableau Guide
 
-A focused, hands-on guide to **Microsoft Power BI Desktop** and **Tableau Desktop**, featuring interactive dashboard designs built from real datasets )**.
+A focused, hands-on guide to **Microsoft Power BI Desktop** and **Tableau Desktop**, featuring interactive dashboard designs built from real datasets ).
 
 ---
 
