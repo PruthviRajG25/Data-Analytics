@@ -1,6 +1,6 @@
-# Data Visualization Lab (BAIL504) — Power BI & Tableau Guide
+# Data Visualization — Power BI & Tableau Guide
 
-A focused, hands-on guide to **Microsoft Power BI Desktop** and **Tableau Desktop**, featuring interactive dashboard designs built from real datasets for the VTU **Data Visualization Lab (`BAIL504`)**.
+A focused, hands-on guide to **Microsoft Power BI Desktop** and **Tableau Desktop**, featuring interactive dashboard designs built from real datasets )**.
 
 ---
 
