@@ -1,0 +1,524 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='62b436b6b46fdfe249267e707743c42a64f4f485a0f67771ec4323212c3cd30d' _.fcp.WorkbookFingerprinting.true...creator-author-id='62b436b6b46fdfe249267e707743c42a64f4f485a0f67771ec4323212c3cd30d' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='704af55524274b46379e8e0c8e8c222f4caf2acdd55f66f6bd1b7e22c695ff6e' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='704af55524274b46379e8e0c8e8c222f4caf2acdd55f66f6bd1b7e22c695ff6e' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Demographics+ (Exp - 2 _joins)' inline='true' name='federated.0z4g5h90f71she19sjt3f0ykz7k6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Exp - 2 _joins' name='excel-direct.15ikaz11n24kbx18lh7gm12w99xd'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='D:/1_Dr HNNCE/5th sem/4_Data Visulization (1)/Data Sets/Exp - 2 _joins.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation join='full' type='join'>
+          <clause type='join'>
+            <expression op='='>
+              <expression op='[Demographics].[EmployeeID]' />
+              <expression op='[Salary].[EmployeeID]' />
+            </expression>
+          </clause>
+          <relation connection='excel-direct.15ikaz11n24kbx18lh7gm12w99xd' name='Demographics' table='[Demographics$]' type='table'>
+            <columns gridOrigin='A1:D11:no:A1:D11:0' header='yes' outcome='6'>
+              <column datatype='integer' name='EmployeeID' ordinal='0' />
+              <column datatype='string' name='NameofEmployee' ordinal='1' />
+              <column datatype='integer' name='EmployeeAge' ordinal='2' />
+              <column datatype='string' name='EmployeeGender' ordinal='3' />
+            </columns>
+          </relation>
+          <relation connection='excel-direct.15ikaz11n24kbx18lh7gm12w99xd' name='Salary' table='[Salary$]' type='table'>
+            <columns gridOrigin='A1:B8:no:A1:B8:0' header='yes' outcome='6'>
+              <column datatype='integer' name='EmployeeID' ordinal='0' />
+              <column datatype='integer' name='EmployeeSalary' ordinal='1' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[EmployeeAge]' value='[Demographics].[EmployeeAge]' />
+          <map key='[EmployeeGender]' value='[Demographics].[EmployeeGender]' />
+          <map key='[EmployeeID (Salary)]' value='[Salary].[EmployeeID]' />
+          <map key='[EmployeeID]' value='[Demographics].[EmployeeID]' />
+          <map key='[EmployeeSalary]' value='[Salary].[EmployeeSalary]' />
+          <map key='[NameofEmployee]' value='[Demographics].[NameofEmployee]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Demographics]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:D11:no:A1:D11:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Salary]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:B8:no:A1:B8:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EmployeeID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EmployeeID]</local-name>
+            <parent-name>[Demographics]</parent-name>
+            <remote-alias>EmployeeID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>NameofEmployee</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[NameofEmployee]</local-name>
+            <parent-name>[Demographics]</parent-name>
+            <remote-alias>NameofEmployee</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EmployeeAge</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EmployeeAge]</local-name>
+            <parent-name>[Demographics]</parent-name>
+            <remote-alias>EmployeeAge</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EmployeeGender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[EmployeeGender]</local-name>
+            <parent-name>[Demographics]</parent-name>
+            <remote-alias>EmployeeGender</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EmployeeID</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EmployeeID (Salary)]</local-name>
+            <parent-name>[Salary]</parent-name>
+            <remote-alias>EmployeeID</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>EmployeeSalary</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[EmployeeSalary]</local-name>
+            <parent-name>[Salary]</parent-name>
+            <remote-alias>EmployeeSalary</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Employee Age' datatype='integer' name='[EmployeeAge]' role='measure' type='quantitative' />
+      <column caption='Employee Gender' datatype='string' name='[EmployeeGender]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[EmployeeID (Salary)]' role='dimension' type='ordinal' />
+      <column caption='Employee ID' datatype='integer' name='[EmployeeID]' role='dimension' type='ordinal' />
+      <column caption='Employee Salary' datatype='integer' name='[EmployeeSalary]' role='measure' type='quantitative' />
+      <column caption='Nameof Employee' datatype='string' name='[NameofEmployee]' role='dimension' type='nominal' />
+      <column caption='Demographics' datatype='table' name='[__tableau_internal_object_id__].[Demographics_A8CB438338C8444493664D51794E507B]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/murra/AppData/Local/Temp/TableauTemp/#TableauTemp_1d4lo9k0r81dag19sq4s80593jxj.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/15/2026 03:25:48 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <cols>
+            <map key='[EmployeeAge]' value='[Extract].[EmployeeAge]' />
+            <map key='[EmployeeGender]' value='[Extract].[EmployeeGender]' />
+            <map key='[EmployeeID (Salary)]' value='[Extract].[EmployeeID]' />
+            <map key='[EmployeeID]' value='[Extract].[EmployeeID1]' />
+            <map key='[EmployeeSalary]' value='[Extract].[EmployeeSalary]' />
+            <map key='[NameofEmployee]' value='[Extract].[NameofEmployee]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>EmployeeID1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[EmployeeID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EmployeeID1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Demographics</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>NameofEmployee</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[NameofEmployee]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>NameofEmployee</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Demographics</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EmployeeAge</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[EmployeeAge]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EmployeeAge</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Demographics</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EmployeeGender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[EmployeeGender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EmployeeGender</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Demographics</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EmployeeID</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[EmployeeID (Salary)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EmployeeID</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Salary</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>EmployeeSalary</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[EmployeeSalary]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>EmployeeSalary</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Salary</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Demographics_A8CB438338C8444493664D51794E507B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Demographics' id='Demographics_A8CB438338C8444493664D51794E507B'>
+            <properties context=''>
+              <relation join='full' type='join'>
+                <clause type='join'>
+                  <expression op='='>
+                    <expression op='[Demographics].[EmployeeID]' />
+                    <expression op='[Salary].[EmployeeID]' />
+                  </expression>
+                </clause>
+                <relation connection='excel-direct.15ikaz11n24kbx18lh7gm12w99xd' name='Demographics' table='[Demographics$]' type='table'>
+                  <columns gridOrigin='A1:D11:no:A1:D11:0' header='yes' outcome='6'>
+                    <column datatype='integer' name='EmployeeID' ordinal='0' />
+                    <column datatype='string' name='NameofEmployee' ordinal='1' />
+                    <column datatype='integer' name='EmployeeAge' ordinal='2' />
+                    <column datatype='string' name='EmployeeGender' ordinal='3' />
+                  </columns>
+                </relation>
+                <relation connection='excel-direct.15ikaz11n24kbx18lh7gm12w99xd' name='Salary' table='[Salary$]' type='table'>
+                  <columns gridOrigin='A1:B8:no:A1:B8:0' header='yes' outcome='6'>
+                    <column datatype='integer' name='EmployeeID' ordinal='0' />
+                    <column datatype='integer' name='EmployeeSalary' ordinal='1' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Demographics+ (Exp - 2 _joins)' name='federated.0z4g5h90f71she19sjt3f0ykz7k6' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0z4g5h90f71she19sjt3f0ykz7k6'>
+            <column caption='Employee Salary' datatype='integer' name='[EmployeeSalary]' role='measure' type='quantitative' />
+            <column caption='Nameof Employee' datatype='string' name='[NameofEmployee]' role='dimension' type='nominal' />
+            <column-instance column='[NameofEmployee]' derivation='None' name='[none:NameofEmployee:nk]' pivot='key' type='nominal' />
+            <column-instance column='[EmployeeSalary]' derivation='Sum' name='[sum:EmployeeSalary:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0z4g5h90f71she19sjt3f0ykz7k6].[none:NameofEmployee:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0z4g5h90f71she19sjt3f0ykz7k6].[sum:EmployeeSalary:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0z4g5h90f71she19sjt3f0ykz7k6].[sum:EmployeeSalary:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#75a1c7' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0z4g5h90f71she19sjt3f0ykz7k6].[sum:EmployeeSalary:qk]</rows>
+        <cols>[federated.0z4g5h90f71she19sjt3f0ykz7k6].[none:NameofEmployee:nk]</cols>
+      </table>
+      <simple-id uuid='{7EFB4785-B3AD-41AB-A771-11D30356AD80}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='128'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='24'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0z4g5h90f71she19sjt3f0ykz7k6].[none:NameofEmployee:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{87A5650F-7D82-4070-ADF1-6A256D6206F3}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
